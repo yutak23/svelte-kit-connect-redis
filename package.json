@@ -31,7 +31,7 @@
 	"dependencies": {
 		"ioredis": "^5.11.1",
 		"redis": "^4.7.1",
-		"svelte-kit-sessions": "^0.4.0"
+		"svelte-kit-sessions": "^0.5.0"
 	},
 	"devDependencies": {
 		"@tsconfig/node18": "^18.2.8",
@@ -47,7 +47,7 @@
 		"eslint-config-prettier": "^9.1.2",
 		"eslint-plugin-import": "^2.32.0",
 		"npm-check-updates": "^17.1.18",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"typescript": "^5.9.3",
 		"vitest": "^1.6.1"
 	},
